@@ -7,7 +7,7 @@ const Skills = () => {
     {
       title: "Languages",
       icon: <Code className="w-8 h-8" />,
-      skills: ["Java", "C", "JavaScript", "HTML", "CSS"],
+      skills: ["Python", "Java", "C", "JavaScript", "HTML", "CSS"],
       color: "bg-blue-500"
     },
     {
@@ -19,13 +19,13 @@ const Skills = () => {
     {
       title: "Back-End",
       icon: <Database className="w-8 h-8" />,
-      skills: ["Node.js", "Express.js"],
+      skills: ["Node.js", "Express.js", "FastAPI"],
       color: "bg-purple-500"
     },
     {
       title: "Database",
       icon: <Database className="w-8 h-8" />,
-      skills: ["MongoDB"],
+      skills: ["MongoDB", "PostgreSQL"],
       color: "bg-orange-500"
     },
     {
@@ -37,7 +37,7 @@ const Skills = () => {
     {
       title: "Other",
       icon: <Smartphone className="w-8 h-8" />,
-      skills: ["UI/UX Design Principles", "Web Application Development"],
+      skills: ["NLP", "Git & GitHub", "UI/UX Design Principles", "Web Application Development"],
       color: "bg-indigo-500"
     }
   ]

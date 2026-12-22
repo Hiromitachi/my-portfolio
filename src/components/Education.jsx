@@ -5,29 +5,29 @@ import { GraduationCap, Calendar, MapPin, Award } from 'lucide-react'
 const Education = () => {
   const education = [
     {
-      degree: "B.Tech in Computer Science & Technology",
+      degree: "B.Tech in Computer Science & Information Technology",
       institution: "ITER, Siksha 'O' Anusandhan",
       location: "Bhubaneswar, Odisha",
-      period: "2022 - 2026",
-      cgpa: "8.56",
-      status: "Current",
+      period: "Nov 2022 – Jul 2026",
+      cgpa: "8.94 / 10",
+      status: "Completed",
       color: "bg-primary"
     },
     {
       degree: "Senior Secondary Education (XII), CBSE (PCM)",
-      institution: "DAV Public School",
-      location: "Bhubaneswar",
-      period: "2020 - 2022",
-      percentage: "85.5%",
+      institution: "TATA D.A.V. Public School",
+      location: "",
+      period: "Apr 2021 – Jun 2022",
+      percentage: "81%",
       status: "Completed",
       color: "bg-secondary"
     },
     {
       degree: "Secondary Education (X), CBSE",
       institution: "Kerala English Medium School",
-      location: "Kerala",
-      period: "2009 - 2020",
-      percentage: "81%",
+      location: "",
+      period: "Apr 2019 – Jun 2020",
+      percentage: "85.5%",
       status: "Completed",
       color: "bg-accent"
     }
@@ -92,10 +92,10 @@ const Education = () => {
                         <Calendar className="w-4 h-4 mr-2" />
                         {edu.period}
                       </div>
-                      <div className="flex items-center">
+                      {edu.location && <div className="flex items-center">
                         <MapPin className="w-4 h-4 mr-2" />
                         {edu.location}
-                      </div>
+                      </div>}
                       <div className="flex items-center">
                         <Award className="w-4 h-4 mr-2" />
                         {edu.cgpa ? `CGPA: ${edu.cgpa}` : `${edu.percentage}`}

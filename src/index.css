@@ -59,3 +59,5 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #C53030;
 }
+#contact, footer { overflow-wrap: anywhere; }
+#contact .grid > * { min-width: 0; }

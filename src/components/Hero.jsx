@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { ChevronDown, Github, Linkedin, Mail } from 'lucide-react'
+import { Download, Gamepad2, ChevronDown, Github, Linkedin, Mail } from 'lucide-react'
 
 const Hero = () => {
   return (
@@ -17,7 +17,7 @@ const Hero = () => {
       </div>
 
       <div className="container-max section-padding relative z-10">
-        <div className="flex flex-col lg:flex-row items-center justify-between min-h-screen pt-20">
+        <div className="flex flex-col lg:flex-row items-center justify-between min-h-screen pt-24">
           {/* Left side - Text content */}
           <motion.div 
             className="lg:w-1/2 text-center lg:text-left"
@@ -33,7 +33,7 @@ const Hero = () => {
               transition={{ delay: 0.3, type: "spring", stiffness: 200 }}
             >
               <h1 className="text-4xl md:text-6xl font-bold text-primary mb-2">
-                Hi I'm<br />Sumaiya!
+                Hi, I'm<br />Sumaiya!
               </h1>
             </motion.div>
 
@@ -43,17 +43,17 @@ const Hero = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.6 }}
             >
-              Welcome to my portfolio!
+              Full-stack developer & designer
             </motion.p>
 
-            <motion.h2 
-              className="text-3xl md:text-5xl font-bold text-primary mb-8"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.8 }}
-            >
-              LET'S EXPLORE !
-            </motion.h2>
+            <div className="flex flex-wrap gap-3 justify-center lg:justify-start mb-7">
+              <a className="btn-primary inline-flex items-center gap-2 !bg-red-700 hover:!bg-red-800" href="/Sumaiya-Kalim-Resume.pdf" download>
+                <Download size={19} aria-hidden="true" /> Download résumé
+              </a>
+              <a className="btn-secondary inline-flex items-center gap-2 !border-purple-700 !text-purple-800 hover:!bg-purple-100" href="https://hiromitachi.github.io/Sumaiya-Portfolio/">
+                <Gamepad2 size={21} aria-hidden="true" /> Arcade version
+              </a>
+            </div>
 
             {/* Social Links */}
             <motion.div 
@@ -97,7 +97,7 @@ const Hero = () => {
           >
             <div className="relative">
               {/* Profile image */}
-              <div className="w-80 h-96 bg-gradient-to-br from-blue-200 to-blue-400 rounded-2xl mx-auto relative overflow-hidden shadow-2xl">
+              <div className="w-72 sm:w-80 h-96 bg-gradient-to-br from-blue-200 to-blue-400 rounded-2xl mx-auto relative overflow-hidden shadow-2xl">
                 <img 
                   src="/image.png" 
                   alt="Sumaiya Kalim"

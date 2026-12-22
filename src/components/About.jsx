@@ -49,10 +49,10 @@ const About = () => {
             viewport={{ once: true }}
           >
             <h3 className="text-2xl font-bold text-dark mb-6">
-              Motivated Computer Science Student & Developer
+              Software development & design
             </h3>
             <p className="text-gray-600 text-lg leading-relaxed mb-6">
-              I'm a detail-oriented Computer Science undergraduate with a strong foundation in 
+              I'm a Computer Science and Information Technology graduate with a strong foundation in
               full-stack web development and front-end design. I'm passionate about building 
               responsive and visually appealing applications that solve real-world problems.
             </p>

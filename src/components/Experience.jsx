@@ -5,25 +5,33 @@ import { Calendar, MapPin, TrendingUp } from 'lucide-react'
 const Experience = () => {
   const experiences = [
     {
+      title: "Designer & Infographic Video Creator",
+      company: "Digital Eagles",
+      period: "Sept 2025 – Oct 2025",
+      location: "Freelance",
+      achievements: ["Designed graphics and infographic videos for organizational communication."],
+      color: "bg-purple-600"
+    },
+    {
       title: "Graphic Designer Intern",
       company: "Namastey Yatri (Startup Tourist Company)",
-      period: "Jan 2024 - Nov 2024",
+      period: "May 2023 – Sept 2023",
       location: "Remote",
       achievements: [
         "Designed marketing content: posts, banners, promotional designs",
         "Collaborated with the marketing team for visual strategy",
-        "Result: Increased brand visibility by 15%"
+        "Produced 15+ visual assets for marketing projects."
       ],
       color: "bg-primary"
     },
     {
-      title: "Graphic Designer",
-      company: "SOA Photography GD Club, ITER",
-      period: "June 2024 - Present",
+      title: "Core Graphic Designer",
+      company: "SOA Photography Club, ITER",
+      period: "Nov 2023 – Jul 2026",
       location: "ITER, Bhubaneswar",
       achievements: [
         "Designed digital artworks, posters, banners for events",
-        "Result: Enhanced participation and social media engagement by 25%"
+        "Created 40+ graphics for club activities and promotions."
       ],
       color: "bg-secondary"
     }

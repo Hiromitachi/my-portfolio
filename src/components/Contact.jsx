@@ -19,10 +19,10 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    // Handle form submission here
-    console.log('Form submitted:', formData)
-    // Reset form
-    setFormData({ name: '', email: '', subject: '', message: '' })
+    const subject = formData.subject.replace(/[\r\n]/g, ' ').trim()
+    const body = [formData.message, '', formData.name, formData.email].join('\r\n')
+    window.location.href = 'mailto:sumaiyakalim18@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body)
   }
 
   const contactInfo = [
@@ -147,6 +147,7 @@ const Contact = () => {
             className="card p-8"
           >
             <h3 className="text-2xl font-bold text-dark mb-6">Send Message</h3>
+            <p className="text-gray-600 mb-4">Review and send your message in your email app.</p>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
@@ -218,7 +219,7 @@ const Contact = () => {
                 className="w-full btn-primary flex items-center justify-center"
               >
                 <Send className="w-5 h-5 mr-2" />
-                Send Message
+                Open email draft
               </button>
             </form>
           </motion.div>

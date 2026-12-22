@@ -5,100 +5,128 @@ import { ExternalLink, Github, Code, Palette, Database } from 'lucide-react'
 const Projects = () => {
   const projects = [
     {
-      title: "Campus Connect",
-      subtitle: "College Community Platform",
-      description: "A comprehensive networking and communication platform for college students and faculty. Features real-time messaging, event management, resource sharing, and community engagement tools built with modern web technologies.",
-      image: "https://images.pexels.com/photos/1595391/pexels-photo-1595391.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["React", "Node.js", "Express.js", "MongoDB", "Socket.io"],
-      features: [
-        "Real-time messaging and notifications using Socket.io",
-        "Event management system with calendar integration",
-        "Resource sharing and collaborative learning features",
-        "Result: Enhanced campus connectivity and student engagement"
-      ],
-      liveLink: "https://campus-connect-phi-six.vercel.app/",
-      githubLink: "https://github.com/Hiromitachi/campus-connect",
-      color: "from-cyan-500 to-blue-600"
+        "title": "AI-Based Voice-Enabled Skill Gap Analyzer",
+        "description": "Built a voice interview platform with 3 services. A React client and Express API send answers to FastAPI, where Sentence Transformers and cosine similarity help generate feedback and a personal learning roadmap.",
+        "technologies": [
+            "React",
+            "Node.js",
+            "FastAPI",
+            "Python",
+            "NLP",
+            "AI"
+        ],
+        "image": "/project-8.svg",
+        "subtitle": "Apr 2026 – Jun 2026",
+        "liveLink": null,
+        "githubLink": null
     },
     {
-      title: "Snackify",
-      subtitle: "Food Ordering & Discovery Platform",
-      description: "A modern food ordering and discovery web application with an intuitive interface. Features menu browsing, cart management, and seamless ordering experience with responsive design deployed on GitHub Pages.",
-      image: "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["React", "Vite", "CSS", "JavaScript"],
-      features: [
-        "Built with React and Vite for optimal performance",
-        "Responsive design with smooth animations and transitions",
-        "Interactive menu browsing and cart management",
-        "Result: Successfully deployed on GitHub Pages with full functionality"
-      ],
-      liveLink: "https://snackifyy.netlify.app/",
-      githubLink: "https://github.com/Hiromitachi/snackify",
-      color: "from-amber-500 to-orange-600"
+        "title": "Speech Bloom – Speech Therapy Exercise Application",
+        "description": "TypeScript-based speech therapy exercise app featuring guided timers, audio cues, structured voice exercises and rest intervals.",
+        "technologies": [
+            "TypeScript",
+            "Guided timers",
+            "Audio cues"
+        ],
+        "image": "/project-7.svg",
+        "subtitle": "",
+        "liveLink": null,
+        "githubLink": "https://github.com/Hiromitachi/Speech-Bloom"
     },
     {
-      title: "Journal Web App",
-      subtitle: "Aesthetic & Responsive Web Application",
-      description: "A full-stack therapeutic journaling application built with Express.js, Node.js, and MongoDB. Features intuitive UI with EJS and CSS, secure routing, and full CRUD functionality for managing journal entries.",
-      image: "https://images.pexels.com/photos/6373478/pexels-photo-6373478.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["Node.js", "Express.js", "MongoDB", "EJS", "CSS"],
-      features: [
-        "Built using Express.js, Node.js, and MongoDB",
-        "Created intuitive and responsive UI with EJS and CSS",
-        "Implemented secure routes and CRUD functionality for journal entries",
-        "Result: Improved productivity and usability for personal journaling"
-      ],
-      liveLink: "#",
-      githubLink: "#",
-      color: "from-blue-500 to-purple-600"
+        "title": "Linux System Maintenance Suite",
+        "description": "Automated 3 routine tasks from one Bash menu. It runs system updates, manages backups and monitors logs.",
+        "technologies": [
+            "Bash",
+            "Linux",
+            "Automation"
+        ],
+        "image": "/project-3.svg",
+        "subtitle": "Nov 2025",
+        "liveLink": null,
+        "githubLink": "https://github.com/Hiromitachi/linux-maintenance-project-wipro"
     },
     {
-      title: "AlumniConnect",
-      subtitle: "Government College Alumni Website - Hackathon Project",
-      description: "Developed during Nirman 2.0 Hackathon at Silicon University. A networking platform for alumni with responsive frontend and robust backend infrastructure.",
-      image: "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["Node.js", "Express.js", "MongoDB", "HTML", "CSS", "JavaScript"],
-      features: [
-        "Developed during Nirman 2.0 Hackathon (Silicon University)",
-        "Built a networking platform for alumni",
-        "Technologies: Node.js, Express.js, MongoDB, responsive front-end",
-        "Result: Successfully deployed and showcased in a live hackathon"
-      ],
-      liveLink: "https://my-alumni-pratikksahoos-projects.vercel.app/",
-      githubLink: "#",
-      color: "from-green-500 to-teal-600"
+        "title": "AlumniConnect – Government College Alumni Website",
+        "description": "Developed during Nirman 2.0 Hackathon at Silicon University. A responsive networking platform for alumni.",
+        "technologies": [
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Responsive UI"
+        ],
+        "image": "/project-0.svg",
+        "subtitle": "Feb 2025 – Mar 2025",
+        "liveLink": "https://my-alumni-pratikksahoos-projects.vercel.app/",
+        "githubLink": null
     },
     {
-      title: "Personal Portfolio Website",
-      subtitle: "Hosted on Netlify",
-      description: "A responsive portfolio website showcasing my work and skills, built with modern web technologies and deployed on Netlify.",
-      image: "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["HTML", "CSS", "JavaScript", "jQuery"],
-      features: [
-        "Designed a responsive site using HTML, CSS, JavaScript, and jQuery",
-        "Integrated animations and interactive components",
-        "Result: Increased portfolio visibility by 30%"
-      ],
-      liveLink: "#",
-      githubLink: "#",
-      color: "from-orange-500 to-red-600"
+        "title": "Campus Connect",
+        "description": "Our team of 4 built a resource guide covering campus locations, notices, study materials and student utilities. I implemented React components, routing and dark mode.",
+        "technologies": [
+            "React.js",
+            "Routing",
+            "JSON",
+            "Dark Mode"
+        ],
+        "image": "/project-6.svg",
+        "subtitle": "Jan 2025 – Mar 2025",
+        "liveLink": "https://campus-connect-phi-six.vercel.app/",
+        "githubLink": "https://github.com/Hiromitachi/campus-connect"
     },
     {
-      title: "Quiz Web Application",
-      subtitle: "Interactive Learning Platform",
-      description: "A timed quiz application with score tracking, featuring interactive UI designed with Figma and Canva for gamified learning experience.",
-      image: "https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&w=600",
-      technologies: ["HTML", "CSS", "JavaScript", "Figma", "Canva"],
-      features: [
-        "Created a timed quiz app with score tracking using HTML, CSS, JavaScript",
-        "Designed interactive UI with Figma and Canva",
-        "Result: Boosted user engagement with gamified learning"
-      ],
-      liveLink: "https://hiromitachi.github.io/quiz-app/",
-      githubLink: "https://hiromitachi.github.io/quiz-app/",
-      color: "from-purple-500 to-pink-600"
+        "title": "Journal Web App",
+        "description": "Write, revisit, edit and delete daily entries. The Express API supports all four CRUD operations on journal entries in MongoDB.",
+        "technologies": [
+            "Express.js",
+            "Node.js",
+            "MongoDB",
+            "CRUD"
+        ],
+        "image": "/project-1.svg",
+        "subtitle": "Jun 2025 – Jul 2025",
+        "liveLink": null,
+        "githubLink": "https://github.com/Hiromitachi/let-s-journal-app"
+    },
+    {
+        "title": "Quiz Web App",
+        "description": "Timed quiz with scoring built using HTML, CSS and JavaScript.",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "image": "/project-4.svg",
+        "subtitle": "",
+        "liveLink": "https://hiromitachi.github.io/quiz-app/",
+        "githubLink": "https://github.com/Hiromitachi/quiz-app"
+    },
+    {
+        "title": "Snackify",
+        "description": "A MERN app for browsing snacks, updating a cart and placing orders.",
+        "technologies": [
+            "MERN",
+            "Dynamic cart",
+            "UI"
+        ],
+        "image": "/project-5.svg",
+        "subtitle": "",
+        "liveLink": "https://snackifyy.netlify.app/",
+        "githubLink": "https://github.com/Hiromitachi/snackify"
+    },
+    {
+        "title": "Portfolio Website",
+        "description": "Responsive personal portfolio with interactive animations.",
+        "technologies": [
+            "Responsive UI",
+            "Interactive animations"
+        ],
+        "image": "/project-2.svg",
+        "subtitle": "",
+        "liveLink": "https://myportfolio-sumaiya.netlify.app/",
+        "githubLink": "https://github.com/Hiromitachi/my-portfolio"
     }
-  ]
+]
 
   const getIcon = (tech) => {
     if (tech.includes('Node') || tech.includes('Express') || tech.includes('JavaScript')) {
@@ -137,41 +165,12 @@ const Projects = () => {
               viewport={{ once: true }}
               className="card overflow-hidden group"
             >
-              {/* Project Image */}
-              <div className="relative overflow-hidden" style={{ aspectRatio: '9/16' }}>
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
-                <div className={`absolute inset-0 bg-gradient-to-r ${project.color} opacity-80`}></div>
-                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="flex space-x-4">
-                    <a
-                      href={project.liveLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-3 bg-white rounded-full hover:scale-110 transition-transform duration-300"
-                    >
-                      <ExternalLink className="w-5 h-5 text-gray-700" />
-                    </a>
-                    <a
-                      href={project.githubLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-3 bg-white rounded-full hover:scale-110 transition-transform duration-300"
-                    >
-                      <Github className="w-5 h-5 text-gray-700" />
-                    </a>
-                  </div>
-                </div>
-              </div>
-
+              <img src={project.image} alt="" loading="lazy" className="w-full h-44 object-cover" />
               {/* Project Content */}
               <div className="p-5">
                 <h3 className="text-xl font-bold text-dark mb-2">{project.title}</h3>
                 <h4 className="text-primary font-semibold mb-3">{project.subtitle}</h4>
-                <p className="text-gray-600 mb-4 line-clamp-3">{project.description}</p>
+                <p className="text-gray-600 mb-4">{project.description}</p>
 
                 {/* Technologies */}
                 <div className="flex flex-wrap gap-2 mb-4">
@@ -186,14 +185,9 @@ const Projects = () => {
                   ))}
                 </div>
 
-                {/* Features */}
-                <div className="space-y-2">
-                  {project.features.slice(0, 2).map((feature, featureIndex) => (
-                    <div key={featureIndex} className="flex items-start text-sm text-gray-600">
-                      <div className="w-2 h-2 bg-primary rounded-full mt-2 mr-3 flex-shrink-0"></div>
-                      <span>{feature}</span>
-                    </div>
-                  ))}
+                <div className="flex flex-wrap gap-5">
+                  {project.liveLink && <a className="flex items-center gap-2 py-3 text-red-800 font-semibold" href={project.liveLink}><ExternalLink size={17}/> Live site</a>}
+                  {project.githubLink && <a className="flex items-center gap-2 py-3 text-purple-800 font-semibold" href={project.githubLink}><Github size={17}/> Source code</a>}
                 </div>
               </div>
             </motion.div>

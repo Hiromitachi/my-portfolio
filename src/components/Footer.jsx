@@ -12,7 +12,7 @@ const Footer = () => {
           <div>
             <h3 className="text-2xl font-bold gradient-text mb-4">Sumaiya Kalim</h3>
             <p className="text-gray-300 mb-4">
-              Computer Science Student & Full-Stack Developer passionate about creating 
+              Computer Science Graduate & Full-Stack Developer passionate about creating
               innovative digital solutions.
             </p>
             <div className="flex space-x-4">
