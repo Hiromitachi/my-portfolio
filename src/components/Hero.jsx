@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { Download, Gamepad2, ChevronDown, Github, Linkedin, Mail } from 'lucide-react'
+import { ExternalLink, Gamepad2, ChevronDown, Github, Linkedin, Mail } from 'lucide-react'
 
 const Hero = () => {
   return (
@@ -47,8 +47,8 @@ const Hero = () => {
             </motion.p>
 
             <div className="flex flex-wrap gap-3 justify-center lg:justify-start mb-7">
-              <a className="btn-primary inline-flex items-center gap-2 !bg-red-700 hover:!bg-red-800" href="/Sumaiya-Kalim-Resume.pdf" download>
-                <Download size={19} aria-hidden="true" /> Download résumé
+              <a className="btn-primary inline-flex items-center gap-2 !bg-red-700 hover:!bg-red-800" href="https://drive.google.com/drive/folders/1wEruKlx72TgQBf14PEBupUVGm5sBk78V?usp=sharing" target="_blank" rel="noopener noreferrer">
+                <ExternalLink size={19} aria-hidden="true" /> View résumé
               </a>
               <a className="btn-secondary inline-flex items-center gap-2 !border-purple-700 !text-purple-800 hover:!bg-purple-100" href="https://hiromitachi.github.io/Sumaiya-Portfolio/">
                 <Gamepad2 size={21} aria-hidden="true" /> Arcade version
